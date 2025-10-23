@@ -1,5 +1,6 @@
 package com.reservation.user;
 
+import com.reservation.place.Place;
 import jakarta.persistence.*;
 @Entity
 @Table(name = "users")

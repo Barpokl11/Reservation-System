@@ -1,9 +1,17 @@
 package com.reservation.orderer;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Entity
 @Table(name = "orderers")
+@Data
+@Builder
+@AllArgsConstructor
+@NoArgsConstructor
 public class Orderer {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
